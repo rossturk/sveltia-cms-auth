@@ -1,3 +1,9 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
 compatibility_date = "2026-11-11"
+
+# Kept here so a redeploy from this repo doesn't wipe them. Neither is secret.
+# GITHUB_CLIENT_SECRET is set as a Secret in the Cloudflare dashboard only.
+[vars]
+ALLOWED_DOMAINS = "asksaltspring.com, www.asksaltspring.com, askss.ross-6d4.workers.dev"
+GITHUB_CLIENT_ID = "Ov23liztuj3py8Qcns0f"
